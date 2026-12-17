@@ -1,4 +1,4 @@
-FROM uspdev/uspdev-php-apache:8.4
+FROM uspdev/uspdev-php-apache:8.5
 
 # PostgreSQL
 USER root
